@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>이형민 · Hyeongmin Lee — Java / Spring Backend Developer</title>
+  <meta name="description" content="안정적인 서버 아키텍처와 대용량 데이터 파이프라인을 설계·운영하는 6년 6개월 차 Java/Spring 백엔드 개발자 이형민의 포트폴리오입니다." />
+  <meta name="author" content="이형민 (Hyeongmin Lee)" />
+  <link rel="canonical" href="https://monoreil.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="이형민 · Hyeongmin Lee — Java / Spring Backend Developer" />
+  <meta property="og:description" content="안정적인 서버 아키텍처와 대용량 데이터 파이프라인을 설계·운영하는 6년 6개월 차 Java/Spring 백엔드 개발자입니다." />
+  <meta property="og:url" content="https://monoreil.github.io/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#080d1a" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      if (saved === 'light' || saved === 'dark') document.documentElement.setAttribute('data-theme', saved);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="이형민 포트폴리오 처음으로">
+        <span class="brand-mark" aria-hidden="true">HL</span>
+        <span class="brand-text">
+          <span class="brand-name">이형민</span>
+          <span class="brand-role">Backend Developer</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="주요 섹션">
+        <a href="#about">About</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#career">Career</a>
+        <a href="#projects">Projects</a>
+        <a href="#cases">Cases</a>
+        <a href="#education">Education</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="다크 모드로 전환" title="테마 전환">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="모바일 메뉴" hidden>
+      <a href="#about">About</a>
+      <a href="#stack">Tech Stack</a>
+      <a href="#career">Career</a>
+      <a href="#projects">Projects</a>
+      <a href="#cases">Cases</a>
+      <a href="#education">Education</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+      <div class="container hero-inner">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Java / Spring Backend Developer
+        </p>
+        <h1 class="hero-title" id="heroTitle">
+          이형민
+          <span class="hero-en">Hyeongmin Lee</span>
+        </h1>
+        <p class="hero-value">
+          안정적인 서버 아키텍처와 대용량 데이터 파이프라인을 설계·운영하는
+          <strong>6년 6개월 차</strong> Java/Spring 백엔드 개발자입니다.
+        </p>
+        <p class="hero-sub">
+          대기업 데이터 플랫폼 서비스 개발·운영 · 공공·지자체 대용량 데이터 ETL · Oracle 데이터베이스 솔루션(GS인증 1등급)
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/Monoreil" target="_blank" rel="noopener">
+            GitHub
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M9 7h8v8" />
+            </svg>
+          </a>
+          <button class="btn btn-ghost" id="printBtn" type="button">
+            인쇄 / PDF 저장
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9V3h12v6" />
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <rect x="6" y="14" width="12" height="7" rx="1" />
+            </svg>
+          </button>
+        </div>
+
+        <dl class="metrics" aria-label="주요 지표">
+          <div class="metric">
+            <dt>총 경력</dt>
+            <dd>6년 6개월</dd>
+          </div>
+          <div class="metric">
+            <dt>MSA 모듈</dt>
+            <dd>8종</dd>
+          </div>
+          <div class="metric">
+            <dt>TDD 코드 커버리지</dt>
+            <dd>80%+</dd>
+          </div>
+          <div class="metric">
+            <dt>GS인증</dt>
+            <dd>1등급</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- About & Core Strengths -->
+    <section class="section" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-no">01 — About</p>
+          <h2 id="aboutTitle">About &amp; Core Strengths</h2>
+          <p class="section-lead">
+            Java와 Spring을 중심으로 백엔드 서비스를 개발해 온 6년 6개월 차 개발자입니다.
+            안정적인 서버 아키텍처와 대용량 데이터 파이프라인을 설계하고 운영해 왔습니다.
+          </p>
+        </header>
+
+        <div class="about-grid">
+          <p class="about-bio reveal">
+            대기업 데이터 플랫폼의 MSA 모듈·백엔드·배치를 개발·운영하고,
+            공공·지자체의 대용량 데이터 수집·가공·마이그레이션과 DW/DM ETL을 구축했습니다.
+            Oracle 데이터베이스 오브젝트 형상관리 솔루션으로 <strong>GS인증 1등급</strong>을 획득했습니다.
+          </p>
+
+          <div class="strength-grid">
+            <article class="strength-card reveal" style="--d:1">
+              <div class="strength-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M12 3v2M12 19v2M3 12h2M19 12h2" />
+                </svg>
+              </div>
+              <h3>문제 분석 · 우선순위화</h3>
+              <p>Oracle에서 Impala-Kudu·PostgreSQL로의 이관 과정에서 Hint·비ANSI SQL과 데이터 타입 차이를 조정하며, 제약 조건 속에서 전환 일정을 지켜냈습니다.</p>
+            </article>
+
+            <article class="strength-card reveal" style="--d:2">
+              <div class="strength-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3 4.5 6v5.5c0 4.4 3.2 7.9 7.5 9.5 4.3-1.6 7.5-5.1 7.5-9.5V6L12 3Z" />
+                  <path d="m9 12 2.2 2.2L15.5 10" />
+                </svg>
+              </div>
+              <h3>장애 원인 분석 → 재발 방지</h3>
+              <p>운영 중 발생한 장애를 로그로 분석하고, 같은 문제가 반복되지 않도록 재발 방지 테스트 코드를 체계화했습니다. TDD 기반 Unit/Integration Test로 코드 커버리지 80%+를 유지합니다.</p>
+            </article>
+
+            <article class="strength-card reveal" style="--d:3">
+              <div class="strength-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v3M12 18v3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M3 12h3M18 12h3M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" />
+                  <circle cx="12" cy="12" r="3.5" />
+                </svg>
+              </div>
+              <h3>안정성과 속도의 균형</h3>
+              <p>Spring Boot REST API·Spring Batch, Kafka(MSK) 메시지 처리, AWS S3·MSK 운영, Git·ArgoCD CI/CD까지 — 기능 개발과 안정적인 운영을 함께 가져갑니다.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="section section-alt" id="stack" aria-labelledby="stackTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-no">02 — Tech Stack</p>
+          <h2 id="stackTitle">Tech Stack</h2>
+          <p class="section-lead">실제 프로젝트에서 사용해 온 기술과 도구입니다.</p>
+        </header>
+
+        <div class="stack-grid">
+          <article class="stack-card reveal" style="--d:1">
+            <h3><span class="stack-dot" data-cat="ops" aria-hidden="true"></span>Backend &amp; API</h3>
+            <ul class="chips">
+              <li class="chip">Java</li>
+              <li class="chip">Spring Boot</li>
+              <li class="chip">Spring Framework</li>
+              <li class="chip">Spring Batch</li>
+              <li class="chip">MyBatis</li>
+              <li class="chip">RESTful API</li>
+              <li class="chip">JWT 인증</li>
+              <li class="chip">전자정부프레임워크</li>
+              <li class="chip">Servlet</li>
+              <li class="chip">JSP</li>
+              <li class="chip">JavaFX</li>
+              <li class="chip">JavaScript</li>
+              <li class="chip">jQuery</li>
+            </ul>
+          </article>
+
+          <article class="stack-card reveal" style="--d:2">
+            <h3><span class="stack-dot" data-cat="data" aria-hidden="true"></span>Data &amp; Pipeline</h3>
+            <ul class="chips">
+              <li class="chip">Apache Kafka (MSK)</li>
+              <li class="chip">Apache NiFi</li>
+              <li class="chip">Apache Spark</li>
+              <li class="chip">Apache Hadoop</li>
+              <li class="chip">Apache Kudu</li>
+              <li class="chip">Greenplum</li>
+              <li class="chip">Parquet</li>
+            </ul>
+          </article>
+
+          <article class="stack-card reveal" style="--d:3">
+            <h3><span class="stack-dot" data-cat="db" aria-hidden="true"></span>Cloud &amp; DevOps</h3>
+            <ul class="chips">
+              <li class="chip">AWS (S3, MSK)</li>
+              <li class="chip">Docker</li>
+              <li class="chip">Git / Git Flow</li>
+              <li class="chip">ArgoCD</li>
+            </ul>
+          </article>
+
+          <article class="stack-card reveal" style="--d:4">
+            <h3><span class="stack-dot" data-cat="biz" aria-hidden="true"></span>Database</h3>
+            <ul class="chips">
+              <li class="chip">Oracle</li>
+              <li class="chip">PostgreSQL</li>
+              <li class="chip">MySQL</li>
+              <li class="chip">MariaDB</li>
+              <li class="chip">MSSQL</li>
+              <li class="chip">MongoDB</li>
+              <li class="chip">SQL 튜닝</li>
+            </ul>
+          </article>
+
+          <article class="stack-card stack-card-wide reveal" style="--d:5">
+            <h3><span class="stack-dot" data-cat="quality" aria-hidden="true"></span>Testing &amp; Quality</h3>
+            <ul class="chips">
+              <li class="chip">TDD</li>
+              <li class="chip">Unit Test</li>
+              <li class="chip">Integration Test</li>
+              <li class="chip">코드 커버리지 80%+</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career -->
+    <section class="section" id="career" aria-labelledby="careerTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-no">03 — Career</p>
+          <h2 id="careerTitle">Career Timeline</h2>
+          <p class="section-lead">총 경력 6년 6개월 · 백엔드 개발과 플랫폼 운영을 이어 왔습니다.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-head">
+              <span class="timeline-period">2025.05 ~ 현재</span>
+              <span class="timeline-status">재직중</span>
+            </div>
+            <h3 class="timeline-role">
+              선임연구원
+              <span class="timeline-org">엔터프라이즈 데이터 플랫폼 개발사</span>
+            </h3>
+            <p class="timeline-project">대기업 데이터 플랫폼 서비스 개발 및 운영</p>
+            <ul class="timeline-list">
+              <li>Spring Boot 기반 REST API·백엔드 서비스 개발, Spring Batch 배치 운영</li>
+              <li>AWS S3·MSK 환경 운영, Apache Kafka 메시지 처리</li>
+              <li>JWT 인증 개발, Git·ArgoCD 기반 CI/CD 배포 관리</li>
+              <li>TDD 기반 Unit/Integration Test 검증, 장애 원인 분석·성능 개선</li>
+            </ul>
+            <ul class="pill-row" aria-label="규모">
+              <li>MSA 모듈 8종</li>
+              <li>백엔드 1종</li>
+              <li>배치 3종</li>
+            </ul>
+            <div class="callout">
+              <span class="callout-label">성과</span>
+              <p>기능별 안정성 검증 체계 구축 · 코드 커버리지 80%+ (TDD) · 운영 장애 원인 분석 후 재발 방지 테스트 코드 체계화</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-head">
+              <span class="timeline-period">2020.04 ~ 2025.01</span>
+              <span class="timeline-duration">4년 10개월</span>
+            </div>
+            <h3 class="timeline-role">
+              백엔드/서버 개발
+              <span class="timeline-org">데이터·SI 전문 기업</span>
+            </h3>
+            <p class="timeline-project">7개 프로젝트 수행</p>
+            <ul class="timeline-list">
+              <li>Oracle 데이터베이스 오브젝트 형상관리 솔루션 개발 — GS인증 1등급 획득</li>
+              <li>광역 지자체 ITS 데이터 플랫폼 고도화 — Kafka·OpenAPI·DB·File 통합 수집, NiFi·Spark ETL</li>
+              <li>지자체 ITS 데이터 마이그레이션 및 DW/DM ETL 고도화 — Oracle → Impala-Kudu·PostgreSQL 이관</li>
+              <li>공공 R&D 과제관리 연계 API, 대학교 학사·연구·산학 시스템, 지자체 BMS 전자결재, 글로벌 뷰티 브랜드 커머스몰 백오피스 개발</li>
+            </ul>
+            <div class="callout">
+              <span class="callout-label">주요 성과</span>
+              <p>GS인증 1등급 획득 · 시·군별 도로교통 데이터 통합 수집·가공 파이프라인 구축 · 일정 내 데이터 마이그레이션 완료</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-no">04 — Projects</p>
+          <h2 id="projectsTitle">Selected Projects</h2>
+          <p class="section-lead">운영·인증·배포부터 대용량 데이터·ETL, DB·솔루션, 업무·커머스까지 8개 프로젝트입니다.</p>
+        </header>
+
+        <div class="filter-wrap reveal">
+          <div class="filter-bar" role="group" aria-label="프로젝트 분류 필터">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">전체</button>
+            <button class="filter-btn" type="button" data-filter="ops" aria-pressed="false">운영·인증·배포</button>
+            <button class="filter-btn" type="button" data-filter="data" aria-pressed="false">대용량 데이터·ETL</button>
+            <button class="filter-btn" type="button" data-filter="db" aria-pressed="false">DB·솔루션</button>
+            <button class="filter-btn" type="button" data-filter="biz" aria-pressed="false">업무·커머스</button>
+          </div>
+          <p class="filter-count" id="projectCount" aria-live="polite">총 8개 프로젝트</p>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <!-- 01 -->
+          <article class="project-card" data-categories="ops">
+            <div class="project-top">
+              <div class="project-tags"><span class="tag" data-cat="ops">운영·인증·배포</span></div>
+              <span class="project-period">2025.05 ~ 재직중</span>
+            </div>
+            <p class="project-org">엔터프라이즈 데이터 플랫폼 개발사 · 선임연구원</p>
+            <h3 class="project-title">대기업 데이터 플랫폼 서비스 개발 및 운영</h3>
+            <ul class="project-points">
+              <li>Spring Boot 기반 REST API·백엔드 서비스 개발, Spring Batch 배치 운영</li>
+              <li>AWS S3·MSK 환경 운영, Apache Kafka 메시지 처리, JWT 인증 개발</li>
+              <li>Git·ArgoCD CI/CD 배포 관리, TDD 기반 Unit/Integration Test 검증</li>
+              <li>운영 중 장애 원인 분석 및 성능 개선</li>
+            </ul>
+            <ul class="project-tech" aria-label="주요 기술">
+              <li>Spring Boot</li>
+              <li>Spring Batch</li>
+              <li>Kafka (MSK)</li>
+              <li>AWS S3</li>
+              <li>JWT</li>
+              <li>ArgoCD</li>
+              <li>TDD</li>
+            </ul>
+            <div class="project-facts">
+              <div class="fact"><span class="fact-label">규모</span><span class="fact-value">MSA 모듈 8종 · 백엔드 1종 · 배치 3종</span></div>
+              <div class="fact"><span class="fact-label">성과</span><span class="fact-value">기능별 안정성 검증 체계 구축 · 코드 커버리지 80%+ (TDD) · 재발 방지 테스트 코드 체계화</span></div>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="project-card" data-categories="db ops">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag" data-cat="db">DB·솔루션</span>
+                <span class="tag" data-cat="ops">운영·인증·배포</span>
+              </div>
+              <span class="project-period">2024.03 ~ 2024.09</span>
+            </div>
+            <p class="project-org">데이터·SI 전문 기업 · 백엔드 개발</p>
+            <h3 class="project-title">Oracle 데이터베이스 오브젝트 형상관리 솔루션 개발</h3>
+            <ul class="project-points">
+              <li>JavaFX·Spring Boot 기반 데스크톱 애플리케이션 개발</li>
+              <li>Oracle 연계, table·view·procedure·package·trigger 변경사항 추적</li>
+              <li>소스 변경 이력 관리 기능 구현</li>
+            </ul>
+            <ul class="project-tech" aria-label="주요 기술">
+              <li>JavaFX</li>
+              <li>Spring Boot</li>
+              <li>Oracle</li>
+            </ul>
+            <div class="project-facts">
+              <div class="fact"><span class="fact-label">규모</span><span class="fact-value">DB 1종 · 데스크톱 앱 1종</span></div>
+              <div class="fact"><span class="fact-label">성과</span><span class="fact-value">GS인증 1등급 획득</span></div>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="project-card" data-categories="data">
+            <div class="project-top">
+              <div class="project-tags"><span class="tag" data-cat="data">대용량 데이터·ETL</span></div>
+              <span class="project-period">2023.05 ~ 2024.03</span>
+            </div>
+            <p class="project-org">데이터·SI 전문 기업 · 백엔드 개발</p>
+            <h3 class="project-title">광역 지자체 ITS(지능형교통체계) 데이터 플랫폼 고도화</h3>
+            <ul class="project-points">
+              <li>Kafka·OpenAPI·DB·File 4종 소스 통합 수집</li>
+              <li>Apache NiFi 기반 ETL, Apache Spark 대용량 가공, Parquet 파일 처리</li>
+              <li>Greenplum DB 적재</li>
+            </ul>
+            <ul class="project-tech" aria-label="주요 기술">
+              <li>Kafka</li>
+              <li>OpenAPI</li>
+              <li>Apache NiFi</li>
+              <li>Apache Spark</li>
+              <li>Parquet</li>
+              <li>Greenplum</li>
+            </ul>
+            <div class="project-facts">
+              <div class="fact"><span class="fact-label">규모</span><span class="fact-value">데이터 소스 4종 · 적재 대상 1종</span></div>
+              <div class="fact"><span class="fact-label">성과</span><span class="fact-value">시·군별 도로교통 데이터 통합 수집·가공 파이프라인 구축</span></div>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article class="project-card" data-categories="biz">
+            <div class="project-top">
+              <div class="project-tags"><span class="tag" data-cat="biz">업무·커머스</span></div>
+              <span class="project-period">2022.11 ~ 2023.02</span>
+            </div>
+            <p class="project-org">데이터·SI 전문 기업 · 백엔드 개발</p>
+            <h3 class="project-title">지자체 버스운행관리시스템(BMS) 전자결재 구축</h3>
+            <ul class="project-points">
+              <li>전자정부프레임워크 기반 전자결재 구축</li>
+              <li>JSP 화면 개발 및 MySQL 연계</li>
+            </ul>
+            <ul class="project-tech" aria-label="주요 기술">
+              <li>전자정부프레임워크</li>
+              <li>JSP</li>
+              <li>MySQL</li>
+            </ul>
+            <div class="project-facts">
+              <div class="fact"><span class="fact-label">규모</span><span class="fact-value">업무 기능 1종 · DB 1종</span></div>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article class="project-card" data-categories="data db">
+            <div class="project-top">
+              <div class="project-tags">
+                <span class="tag" data-cat="data">대용량 데이터·ETL</span>
+                <span class="tag" data-cat="db">DB·솔루션</span>
+              </div>
+              <span class="project-period">2022.05 ~ 2023.04</span>
+            </div>
+            <p class="project-org">데이터·SI 전문 기업 · 백엔드 개발</p>
+            <h3 class="project-title">지자체 ITS 데이터 마이그레이션 및 DW/DM ETL 고도화</h3>
+            <ul class="project-points">
+              <li>Apache NiFi 기반 데이터 마이그레이션 수행</li>
+              <li>Oracle → Impala-Kudu·PostgreSQL 이관</li>
+              <li>원시 DB·DW·DM 단계별 ETL 구성</li>
+              <li>Oracle Hint 및 비ANSI SQL 수정, 데이터 타입 차이 조정으로 일정 내 기능 전환·이관 완료</li>
+            </ul>
+            <ul class="project-tech" aria-label="주요 기술">
+              <li>Apache NiFi</li>
+              <li>Kudu</li>
+              <li>PostgreSQL</li>
+              <li>Oracle</li>
+            </ul>
+            <div class="project-facts">
+              <div class="fact"><span class="fact-label">규모</span><span class="fact-value">원시 DB 1종 · DW 1종 · DM 1종</span></div>
+              <div class="fact"><span class="fact-label">성과</span><span class="fact-value">일정 내 기능 전환·이관 완료</span></div>
+            </div>
+          </article>
+
+          <!-- 06 -->
+          <article class="project-card" data-categories="biz">
+            <div class="project-top">
+              <div class="project-tags"><span class="tag" data-cat="biz">업무·커머스</span></div>
+              <span class="project-period">2022.01 ~ 2022.03</span>
+            </div>
+            <p class="project-org">데이터·SI 전문 기업 · 백엔드 개발</p>
+            <h3 class="project-title">공공 R&amp;D 과제관리시스템 데이터 연계 API</h3>
+            <ul class="project-points">
+              <li>기관 간 데이터 연계 RESTful API 개발</li>
+              <li>기관 사용자 등록·관리·회원가입·로그인 화면 구현</li>
+              <li>MVC 패턴 기반으로 화면과 API 구성</li>
+            </ul>
+            <ul class="project-tech" aria-label="주요 기술">
+              <li>RESTful API</li>
+              <li>MVC</li>
+            </ul>
+            <div class="project-facts">
+              <div class="fact"><span class="fact-label">규모</span><span class="fact-value">연계 시스템 2종 · 사용자 기능 3종</span></div>
+            </div>
+          </article>
+
+          <!-- 07 -->
+          <article class="project-card" data-categories="biz">
+            <div class="project-top">
+              <div class="project-tags"><span class="tag" data-cat="biz">업무·커머스</span></div>
+              <span class="project-period">2021.06 ~ 2021.08</span>
+            </div>
+            <p class="project-org">데이터·SI 전문 기업 · 백엔드 개발</p>
+            <h3 class="project-title">대학교 학사·연구·산학 시스템 고도화</h3>
+            <ul class="project-points">
+              <li>다중부서 첨부, 부서별 개별파일 발송 이관</li>
+              <li>ERP 연계문서, 전자결재 연동문서 커스터마이징 및 결재유형 추가</li>
+              <li>기존 그룹웨어 기능 이식</li>
+            </ul>
+            <ul class="project-tech" aria-label="주요 기술">
+              <li>ERP 연계</li>
+              <li>전자결재</li>
+            </ul>
+            <div class="project-facts">
+              <div class="fact"><span class="fact-label">규모</span><span class="fact-value">연계 시스템 2종</span></div>
+            </div>
+          </article>
+
+          <!-- 08 -->
+          <article class="project-card" data-categories="biz">
+            <div class="project-top">
+              <div class="project-tags"><span class="tag" data-cat="biz">업무·커머스</span></div>
+              <span class="project-period">2020.08 ~ 2021.01</span>
+            </div>
+            <p class="project-org">데이터·SI 전문 기업 · 백엔드 개발</p>
+            <h3 class="project-title">글로벌 뷰티 브랜드 커머스몰 백오피스 개발</h3>
+            <ul class="project-points">
+              <li>Spring Boot 기반 관리자 페이지 개발, MVC 패턴 적용</li>
+              <li>게시물·해시태그·스마트 필터 관리 기능 구현</li>
+              <li>MyBatis DB 연동</li>
+            </ul>
+            <ul class="project-tech" aria-label="주요 기술">
+              <li>Spring Boot</li>
+              <li>MVC</li>
+              <li>MyBatis</li>
+            </ul>
+            <div class="project-facts">
+              <div class="fact"><span class="fact-label">규모</span><span class="fact-value">관리자 기능 3종 · 브랜드몰 1종</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Troubleshooting & Engineering Case -->
+    <section class="section" id="cases" aria-labelledby="casesTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-no">05 — Engineering Cases</p>
+          <h2 id="casesTitle">Troubleshooting &amp; Engineering Case</h2>
+          <p class="section-lead">실제로 부딪힌 문제를 분석하고, 해결하고, 다시 반복되지 않게 만든 두 가지 기록입니다.</p>
+        </header>
+
+        <div class="case-list">
+          <article class="case-card reveal">
+            <div class="case-head">
+              <span class="case-no">CASE 01</span>
+              <h3>Oracle → Impala-Kudu · PostgreSQL 마이그레이션 호환성 해결</h3>
+              <p class="case-meta">지자체 ITS 데이터 마이그레이션 및 DW/DM ETL 고도화 · 2022.05 ~ 2023.04</p>
+            </div>
+            <div class="case-flow">
+              <div class="case-step">
+                <span class="case-step-label">문제</span>
+                <p>Oracle 기반 원시 DB를 Impala-Kudu와 PostgreSQL로 이관하는 과정에서 Oracle 전용 Hint와 비ANSI SQL, 데이터 타입 차이로 호환성 문제가 발생했습니다.</p>
+              </div>
+              <div class="case-step">
+                <span class="case-step-label">해결</span>
+                <p>Apache NiFi 기반 마이그레이션 흐름에서 Oracle Hint 및 비ANSI SQL을 수정하고, 대상 DB에 맞게 데이터 타입 차이를 조정했습니다.</p>
+              </div>
+              <div class="case-step">
+                <span class="case-step-label">결과</span>
+                <p>원시 DB → DW → DM 단계별 ETL 전환을 일정 내에 완료하고, 기능 전환·이관을 마쳤습니다.</p>
+              </div>
+            </div>
+            <ul class="case-tags" aria-label="관련 기술">
+              <li>Apache NiFi</li>
+              <li>Oracle</li>
+              <li>Impala-Kudu</li>
+              <li>PostgreSQL</li>
+              <li>SQL 튜닝</li>
+            </ul>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-head">
+              <span class="case-no">CASE 02</span>
+              <h3>운영 장애 원인 분석 → 재발 방지 테스트 코드 체계화</h3>
+              <p class="case-meta">대기업 데이터 플랫폼 서비스 개발 및 운영 · 2025.05 ~ 재직중</p>
+            </div>
+            <div class="case-flow">
+              <div class="case-step">
+                <span class="case-step-label">문제</span>
+                <p>운영 중 발생한 장애의 원인을 로그 기반으로 분석해야 했고, 같은 문제가 다시 발생하지 않도록 검증 체계가 필요했습니다.</p>
+              </div>
+              <div class="case-step">
+                <span class="case-step-label">해결</span>
+                <p>장애 원인을 분석한 뒤 재발 방지 테스트 코드를 체계화하고, TDD 기반 Unit/Integration Test로 기능을 검증했습니다.</p>
+              </div>
+              <div class="case-step">
+                <span class="case-step-label">결과</span>
+                <p>기능별 안정성 검증 체계를 구축하고 코드 커버리지 80%+ (TDD)를 유지하고 있습니다.</p>
+              </div>
+            </div>
+            <ul class="case-tags" aria-label="관련 기술">
+              <li>Spring Boot</li>
+              <li>Spring Batch</li>
+              <li>Apache Kafka (MSK)</li>
+              <li>TDD</li>
+              <li>Unit / Integration Test</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certification -->
+    <section class="section section-alt" id="education" aria-labelledby="eduTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-no">06 — Education &amp; Certification</p>
+          <h2 id="eduTitle">Education &amp; Certification</h2>
+        </header>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal" style="--d:1">
+            <div class="edu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10 12 5 2 10l10 5 10-5Z" />
+                <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5" />
+              </svg>
+            </div>
+            <div>
+              <p class="edu-kind">학사</p>
+              <h3>컴퓨터공학 학사</h3>
+              <p class="edu-desc">4년제 컴퓨터공학 전공 졸업</p>
+            </div>
+          </article>
+
+          <article class="edu-card reveal" style="--d:2">
+            <div class="edu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9" r="5" />
+                <path d="M8.5 13.5 7 21l5-2.6L17 21l-1.5-7.5" />
+              </svg>
+            </div>
+            <div>
+              <p class="edu-kind">자격증</p>
+              <h3>정보처리기사</h3>
+              <p class="edu-desc">국가기술자격</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">이형민 · Hyeongmin Lee</p>
+        <p class="footer-note">회사명·고객사명 등 식별 정보는 일반화하여 표기했습니다.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Monoreil" target="_blank" rel="noopener">GitHub @Monoreil ↗</a>
+        <a href="#top">맨 위로 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
